@@ -59,7 +59,55 @@ window.ECUPRO_CONFIG = {
           "question": "Como posso comprar?",
           "answer": "Solicite uma cotação pelo WhatsApp. A equipe confirmará a configuração, a disponibilidade e as condições comerciais. Não há checkout ou pagamento neste site."
         }
-      ]
+      ],
+      "translations": {
+        "en": {
+          "tag": "ECU READING AND WRITING",
+          "package": "101 modules",
+          "description": "Software for reading and writing electronic control units. Explore the solution for your automotive workflow and confirm the required modules and interface before purchasing.",
+          "capabilities": [
+            {
+              "icon": "read",
+              "title": "File reading",
+              "description": "Ask about ECU memory reading options for the compatible module and protocol."
+            },
+            {
+              "icon": "write",
+              "title": "File writing",
+              "description": "Evaluate file writing on compatible units, with the correct interface and requirements."
+            },
+            {
+              "icon": "modules",
+              "title": "101-module package",
+              "description": "Offer of 101 modules. Confirm package contents, applicable modules and licensing terms when requesting a quote."
+            }
+          ],
+          "compatibility": "Support depends on the vehicle, electronic unit, module, protocol and interface. Confirm the exact list of modules with our sales team.",
+          "requirements": "Confirm the operating system, communication interface, activation and any other requirements before purchasing.",
+          "faq": [
+            {
+              "question": "Does PCMFLASH work with my ECU?",
+              "answer": "It depends on the electronic unit and the interface used. Tell us your vehicle, year, ECU model and what you need to do so we can confirm compatibility."
+            },
+            {
+              "question": "What is included in the 101-module package?",
+              "answer": "The offer includes 101 modules. Request the list of included modules and confirm which ones apply to your work."
+            },
+            {
+              "question": "How do licensing and activation work?",
+              "answer": "License terms, activation and any hardware requirements are provided in the quote before purchase."
+            },
+            {
+              "question": "How can I get installation and support information?",
+              "answer": "Contact our sales team on WhatsApp for guidance and to confirm the installation, support and update terms applicable to your purchase."
+            },
+            {
+              "question": "How can I purchase?",
+              "answer": "Request a quote via WhatsApp. Our team will confirm configuration, availability and commercial terms. There is no checkout or payment on this website."
+            }
+          ]
+        }
+      }
     }
   ]
 };

@@ -15,3 +15,10 @@ metaPixelId e tiktokPixelId ficam vazios por padrão. Configure apenas os IDs da
 ## Deploy
 O Worker existente ecupro usa npx wrangler deploy a partir da raiz, sem build obrigatório e com arquivos estáticos versionados. O arquivo wrangler.jsonc preserva a rota workers.dev atual. As regras _redirects existentes foram preservadas. .assetsignore exclui arquivos de desenvolvimento da publicação.
 Valide a versão no Cloudflare após o commit, acessando a home e a URL de produto. Não publique anúncios antes de confirmar relação das cargas, licenciamento, requisitos e mídia real.
+
+## Idiomas / Languages
+A versão padrão detecta a preferência do navegador e usa inglês para visitantes sem português ou inglês entre seus idiomas. O seletor PT/EN no cabeçalho permite escolher manualmente e guarda a preferência neste dispositivo. Links de campanha com idioma explícito prevalecem sobre a detecção.
+- Português: /pt/ e /pt/software/pcmflash-15/
+- Inglês: /en/ e /en/software/pcmflash-15/
+- Automático: / e /software/pcmflash-15/
+O catálogo mantém as traduções em products[].translations.en. Ao cadastrar um produto, forneça o texto em ambos os idiomas; depois execute node scripts/build.mjs e versione os arquivos gerados. As mensagens de WhatsApp também são localizadas; os parâmetros UTM acompanham a sessão. Não é usada geolocalização por IP.

@@ -1,7 +1,9 @@
 (() => {
   'use strict';
   const config = window.ECUPRO_CONFIG;
-  if (!config) return;
+  if (!config || window.ECUPRO_REDIRECTING) return;
+  const en = document.documentElement.lang === "en";
+  const t = (pt, english) => en ? english : pt;
   const { site, products } = config;
   const current = products.find(p => p.slug === document.body.dataset.product) || products[0];
   const keys = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
@@ -25,17 +27,17 @@
   // Remove arbitrary query data before loading third-party pixels. Keep hash navigation.
   if (location.search) history.replaceState(null,'',location.pathname+location.hash);
   const sourceMap = {instagram:'Instagram',ig:'Instagram',tiktok:'TikTok',tt:'TikTok',facebook:'Facebook',fb:'Facebook',meta:'Meta'};
-  const source = sourceMap[String(utm.utm_source||'').toLowerCase()] || (utm.utm_source?'Outra campanha':'Site ECUPRO');
+  const source = sourceMap[String(utm.utm_source||'').toLowerCase()] || (utm.utm_source?t('Outra campanha','Other campaign'):t('Site ECUPRO','ECUPRO website'));
   const terms = {
-    quote: 'Gostaria de solicitar uma cotação',
-    compatibility: 'Gostaria de confirmar a compatibilidade',
-    demo: 'Gostaria de solicitar uma demonstração',
-    specialist: 'Gostaria de falar com um especialista'
+    quote: t('Gostaria de solicitar uma cotação','I would like a quote'),
+    compatibility: t('Gostaria de confirmar a compatibilidade','I would like to confirm compatibility'),
+    demo: t('Gostaria de solicitar uma demonstração','I would like to request a demonstration'),
+    specialist: t('Gostaria de falar com um especialista','I would like to speak to a specialist')
   };
   document.querySelectorAll('[data-contact]').forEach(link => {
     const product = products.find(p=>p.slug===link.dataset.product) || current;
     const purpose=terms[link.dataset.contact]||terms.quote;
-    const message = ['Olá, equipe ECUPRO! '+purpose+' do '+product.name+'.','Origem: '+source,utm.utm_campaign?'Campanha: '+utm.utm_campaign:''].filter(Boolean).join('\n');
+    const message = [t('Olá, equipe ECUPRO! ','Hello ECUPRO team! ')+purpose+t(' do ',' for ')+product.name+'.',t('Origem: ','Source: ')+source,utm.utm_campaign?t('Campanha: ','Campaign: ')+utm.utm_campaign:''].filter(Boolean).join('\n');
     link.href='https://wa.me/'+site.whatsapp+'?text='+encodeURIComponent(message);
     link.addEventListener('click',()=>conversion(product,link.dataset.contact||'quote'));
   });
@@ -65,7 +67,7 @@
     if(validTikTok&&window.ttq)window.ttq.track('Contact',{content_id:product.slug,content_type:'product',description:kind});
     document.dispatchEvent(new CustomEvent('ecupro:conversion',{detail:{event:'Contact',product:product.slug,kind}}));
   }
-  function openPrivacy(){state.textContent=(validMeta||validTikTok)?'Medição publicitária '+(consent==='accept'?'permitida.':'não autorizada.'):'Nenhum pixel de publicidade está configurado no momento.';if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
+  function openPrivacy(){state.textContent=(validMeta||validTikTok)?t('Medição publicitária ','Advertising measurement ')+(consent==='accept'?t('permitida.','allowed.'):t('não autorizada.','not authorized.')):t('Nenhum pixel de publicidade está configurado no momento.','No advertising pixels are currently configured.');if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
   function closePrivacy(){if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');}
   document.querySelectorAll('[data-privacy]').forEach(b=>b.addEventListener('click',openPrivacy));
   dialog.querySelector('[data-close]').addEventListener('click',closePrivacy);
