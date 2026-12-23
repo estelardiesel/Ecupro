@@ -6,3 +6,4 @@ README.md
 catalog.json
 scripts/
 node_modules/
+.wrangler/
