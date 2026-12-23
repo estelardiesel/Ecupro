@@ -16,7 +16,7 @@ const esc=x=>String(x??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&
 const quote=(p, label='Solicitar cotação',cls='button primary',kind='quote')=>`<a class="${cls}" href="https://wa.me/${site.whatsapp}?text=${encodeURIComponent('Olá! Gostaria de solicitar uma cotação do '+p.name+'.')}" data-contact="${kind}" data-product="${esc(p.slug)}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>`;
 const icons={read:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>',write:'<path d="M12 17V5m-5 5 5-5 5 5M4 16v4h16v-4"/>',modules:'<rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/>'};
 const icon=n=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[n]||icons.modules}</svg>`;
-const logo=`<a class="brand" href="/" aria-label="ECUPRO Technologies, página inicial"><span class="brand-mark">E<span></span></span><span class="brand-word">ECU<span>PRO</span><small>TECHNOLOGIES</small></span></a>`;
+const logo=`<a class="brand" href="/" aria-label="ECUPRO Technologies, página inicial"><span class="brand-mark">E<span></span></span><span class="brand-word">ECU<span>PRO</span><small>ECU PROGRAMMING</small></span></a>`;
 function media(p){
   const images=p.images||[], videos=p.videos||[];
   if(!images.length&&!videos.length) return `<div class="media-placeholder"><div class="media-symbol">${icon('modules')}</div><div><h3>Demonstração do software</h3><p>Solicite imagens e detalhes da versão oferecida. A ilustração acima é conceitual, não uma captura da interface.</p></div>${quote(p,'Solicitar demonstração','button outline','demo')}</div>`;
