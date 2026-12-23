@@ -1,5 +1,82 @@
-document.getElementById("year").textContent=new Date().getFullYear();
-// Configure the commercial WhatsApp number before publishing (international digits only).
-const WHATSAPP_NUMBER="";
-const cta=document.getElementById("whatsapp");
-if(WHATSAPP_NUMBER){const msg=encodeURIComponent("Olá! Gostaria de solicitar uma cotação das soluções ECUPRO.");cta.href="https://wa.me/"+WHATSAPP_NUMBER+"?text="+msg;}
+(() => {
+  'use strict';
+  const config = window.ECUPRO_CONFIG;
+  if (!config) return;
+  const { site, products } = config;
+  const current = products.find(p => p.slug === document.body.dataset.product) || products[0];
+  const keys = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  const storage = (type, key, value) => {
+    try {
+      const s = window[type];
+      if (value === undefined) return s.getItem(key);
+      s.setItem(key,value);
+    } catch {}
+    return null;
+  };
+  // Store campaign codes only, never email addresses, phone numbers or free-form user input.
+  const clean = value => /^[a-z0-9_-]{1,64}$/i.test(value || '') && !/\d{9,}/.test(value) ? value : '';
+  const query = new URLSearchParams(location.search);
+  let utm = {};
+  try { utm = JSON.parse(storage('sessionStorage','ecupro_campaign') || '{}'); } catch {}
+  if (keys.some(k => query.has(k))) {
+    utm = Object.fromEntries(keys.map(k => [k,clean(query.get(k))]).filter(([,v])=>v));
+    storage('sessionStorage','ecupro_campaign',JSON.stringify(utm));
+  }
+  // Remove arbitrary query data before loading third-party pixels. Keep hash navigation.
+  if (location.search) history.replaceState(null,'',location.pathname+location.hash);
+  const sourceMap = {instagram:'Instagram',ig:'Instagram',tiktok:'TikTok',tt:'TikTok',facebook:'Facebook',fb:'Facebook',meta:'Meta'};
+  const source = sourceMap[String(utm.utm_source||'').toLowerCase()] || (utm.utm_source?'Outra campanha':'Site ECUPRO');
+  const terms = {
+    quote: 'Gostaria de solicitar uma cotação',
+    compatibility: 'Gostaria de confirmar a compatibilidade',
+    demo: 'Gostaria de solicitar uma demonstração',
+    specialist: 'Gostaria de falar com um especialista'
+  };
+  document.querySelectorAll('[data-contact]').forEach(link => {
+    const product = products.find(p=>p.slug===link.dataset.product) || current;
+    const purpose=terms[link.dataset.contact]||terms.quote;
+    const message = ['Olá, equipe ECUPRO! '+purpose+' do '+product.name+'.','Origem: '+source,utm.utm_campaign?'Campanha: '+utm.utm_campaign:''].filter(Boolean).join('\n');
+    link.href='https://wa.me/'+site.whatsapp+'?text='+encodeURIComponent(message);
+    link.addEventListener('click',()=>conversion(product,link.dataset.contact||'quote'));
+  });
+  const validMeta=/^\d{5,25}$/.test(site.metaPixelId||'');
+  const validTikTok=/^[A-Z0-9]{5,40}$/i.test(site.tiktokPixelId||'');
+  let consent=storage('localStorage','ecupro_measurement') || 'unset', started=false;
+  const dialog=document.getElementById('privacy-dialog'), state=document.getElementById('tracking-state');
+  const appendScript=src=>{const script=document.createElement('script');script.async=true;script.src=src;document.head.appendChild(script);};
+  function startPixels(){
+    if(consent!=='accept'||started)return;started=true;
+    if(validMeta){
+      if(!window.fbq){const fbq=function(){fbq.callMethod?fbq.callMethod.apply(fbq,arguments):fbq.queue.push(arguments);};fbq.push=fbq;fbq.loaded=true;fbq.version='2.0';fbq.queue=[];window.fbq=window._fbq=fbq;appendScript('https://connect.facebook.net/en_US/fbevents.js');}
+      window.fbq('consent','grant');window.fbq('init',site.metaPixelId);window.fbq('track','PageView');
+    }
+    if(validTikTok){
+      window.TiktokAnalyticsObject='ttq';const ttq=window.ttq=window.ttq||[];
+      for(const method of ['page','track','identify','instances','debug','on','off','once','ready','alias','group','enableCookie','disableCookie','holdConsent','revokeConsent','grantConsent'])ttq[method]=(...args)=>ttq.push([method,...args]);
+      ttq._i=ttq._i||{};ttq._i[site.tiktokPixelId]=[];ttq._i[site.tiktokPixelId]._u='https://analytics.tiktok.com/i18n/pixel/events.js';ttq._t=ttq._t||{};ttq._t[site.tiktokPixelId]=+new Date();ttq._o=ttq._o||{};ttq._o[site.tiktokPixelId]={};
+      appendScript('https://analytics.tiktok.com/i18n/pixel/events.js?sdkid='+encodeURIComponent(site.tiktokPixelId)+'&lib=ttq');ttq.page();
+    }
+  }
+  function conversion(product, kind){
+    if(consent!=='accept')return;
+    // Contact records a click, not a completed purchase or delivered message.
+    const payload={content_name:product.name,content_ids:[product.slug],content_type:'product',contact_type:kind};
+    if(validMeta&&window.fbq)window.fbq('track','Contact',payload);
+    if(validTikTok&&window.ttq)window.ttq.track('Contact',{content_id:product.slug,content_type:'product',description:kind});
+    document.dispatchEvent(new CustomEvent('ecupro:conversion',{detail:{event:'Contact',product:product.slug,kind}}));
+  }
+  function openPrivacy(){state.textContent=(validMeta||validTikTok)?'Medição publicitária '+(consent==='accept'?'permitida.':'não autorizada.'):'Nenhum pixel de publicidade está configurado no momento.';if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}
+  function closePrivacy(){if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');}
+  document.querySelectorAll('[data-privacy]').forEach(b=>b.addEventListener('click',openPrivacy));
+  dialog.querySelector('[data-close]').addEventListener('click',closePrivacy);
+  dialog.querySelectorAll('[data-consent]').forEach(b=>b.addEventListener('click',()=>{
+    const old=consent;consent=b.dataset.consent;storage('localStorage','ecupro_measurement',consent);
+    if(consent==='accept')startPixels();
+    closePrivacy();
+    // Reload without tags if consent was revoked, preventing future requests.
+    if(old==='accept'&&consent==='reject'&&started)location.reload();
+  }));
+  if(consent==='accept')startPixels();
+  else if(consent==='unset'&&(validMeta||validTikTok))openPrivacy();
+  document.getElementById('year').textContent=new Date().getFullYear();
+})();

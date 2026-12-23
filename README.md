@@ -1,28 +1,17 @@
 # ECUPRO Technologies
+Site estático mobile-first para cotação de softwares automotivos. Produção: Cloudflare Workers (estelardiesel/Ecupro, branch main). Sem checkout e sem backend comercial. O WhatsApp abre uma solicitação; não registra uma venda nem envia a mensagem sozinho.
 
-Initial static website scaffold for Cloudflare Pages.
+## Catálogo
+Edite `catalog.json`: cada produto tem slug, nome, versão, descrição, pacote, recursos, compatibilidade, requisitos, fotos, vídeos, perguntas frequentes e status published. Apenas produtos published aparecem. Para fotos e vídeos, use arquivos reais/autorizados em assets; inclua texto alternativo, dimensão e legenda. Não invente especificações.
 
-## Current scope
-- Portuguese institutional landing page
-- Responsive dark interface with fluorescent violet accents
-- ECU Reader, Programmer and Diagnostics product-category presentation
-- Quote-first commercial flow via WhatsApp; no cart or checkout
-- Cloudflare Pages-compatible static structure
+Execute `node scripts/build.mjs` para regenerar a home, páginas de produtos e dados do navegador. Commit dos arquivos gerados junto com o catálogo. Campanhas iniciais devem usar /software/pcmflash-15/. Ao despublicar um produto, retire também a pasta gerada do repositório. A configuração de site, telefone, domínio e IDs de pixels fica no catálogo.
 
-## Before publishing
-1. Set WHATSAPP_NUMBER in assets/js/main.js (country code + area code + number, digits only).
-2. Replace conceptual product descriptions with validated specifications and compatibility.
-3. Add final logo, legal pages, privacy policy, terms and contact information.
-4. Connect this repository to Cloudflare Pages.
+## Contato e conversão
+WhatsApp comercial: +55 11 91131-4089. Link abre mensagem predefinida com produto, finalidade e origem. UTMs são capturadas na sessão; somente códigos restritos são mantidos e nenhum conteúdo de conversa é enviado aos pixels. Para campanhas recomendamos utm_source=instagram|tiktok|facebook e códigos simples de campanha, sem dados pessoais.
 
-## Cloudflare Pages configuration
-- Framework preset: None
-- Build command: leave empty
-- Build output directory: /
-- Production branch: main
+## Medição
+metaPixelId e tiktokPixelId ficam vazios por padrão. Configure apenas os IDs da conta comercial confirmada, regenere o site e valide com as ferramentas de teste dos respectivos gerenciadores. O visitante precisa permitir medição antes de carregar os scripts. Eventos de contato registram clique, não mensagem entregue ou compra. As preferências podem ser alteradas no rodapé. Complete a política de privacidade comercial e revise a medição antes de ativar tags.
 
-## Planned architecture
-Website, customer portal, admin dashboard, secure licensing API, protected downloads and Windows client integration.
-
-## Not implemented yet
-Authentication, customer database, licensing activation, protected downloads, payment and admin backend. These require secure server-side implementation and are not simulated in the frontend.
+## Deploy
+O Worker existente ecupro usa npx wrangler deploy a partir da raiz, sem build obrigatório e com arquivos estáticos versionados. O arquivo wrangler.jsonc preserva a rota workers.dev atual. As regras _redirects existentes foram preservadas. .assetsignore exclui arquivos de desenvolvimento da publicação.
+Valide a versão no Cloudflare após o commit, acessando a home e a URL de produto. Não publique anúncios antes de confirmar relação das cargas, licenciamento, requisitos e mídia real.

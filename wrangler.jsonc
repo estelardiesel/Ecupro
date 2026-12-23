@@ -1,0 +1,6 @@
+{
+  "name": "ecupro",
+  "compatibility_date": "2026-12-23",
+  "assets": { "directory": "." },
+  "workers_dev": true
+}
