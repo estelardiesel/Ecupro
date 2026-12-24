@@ -66,7 +66,20 @@
     input.addEventListener('input',filterModules);
     directory.querySelector('[data-clear-modules]').addEventListener('click',()=>{input.value='';filterModules();input.focus();});
     document.querySelectorAll('[data-open-modules]').forEach(a=>a.addEventListener('click',()=>{directory.open=true;}));
-    const openDirectory=()=>{if(location.hash==='#cargas'||location.hash==='#module-directory-list')directory.open=true;};
+    const showModule=n=>{
+      const el=document.getElementById('carga-'+n);
+      if(!el)return;
+      directory.open=true;
+      const row=el.closest('[data-module-row]');
+      if(row?.hidden){input.value='';filterModules();}
+      el.open=true;
+    };
+    directory.querySelectorAll('[data-show-module]').forEach(a=>a.addEventListener('click',()=>showModule(a.dataset.showModule)));
+    const openDirectory=()=>{
+      if(location.hash==='#cargas'||location.hash==='#module-directory-list')directory.open=true;
+      const match=location.hash.match(/^#carga-(\d{1,3})$/);
+      if(match)showModule(match[1]);
+    };
     window.addEventListener('hashchange',openDirectory);
     openDirectory();filterModules();
   }
