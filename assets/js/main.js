@@ -37,7 +37,8 @@
   document.querySelectorAll('[data-contact]').forEach(link => {
     const product = products.find(p=>p.slug===link.dataset.product) || current;
     const purpose=terms[link.dataset.contact]||terms.quote;
-    const message = [t('Olá, equipe ECUPRO! ','Hello ECUPRO team! ')+purpose+t(' do ',' for ')+product.name+'.',t('Origem: ','Source: ')+source,utm.utm_campaign?t('Campanha: ','Campaign: ')+utm.utm_campaign:''].filter(Boolean).join('\n');
+    const moduleNumber = /^\d{1,3}$/.test(link.dataset.module||'') ? link.dataset.module : '';
+    const message = [t('Olá, equipe ECUPRO! ','Hello ECUPRO team! ')+purpose+t(' do ',' for ')+product.name+'.',moduleNumber?t('Módulo: ','Module: ')+moduleNumber:'',t('Origem: ','Source: ')+source,utm.utm_campaign?t('Campanha: ','Campaign: ')+utm.utm_campaign:''].filter(Boolean).join('\n');
     link.href='https://wa.me/'+site.whatsapp+'?text='+encodeURIComponent(message);
     link.addEventListener('click',()=>conversion(product,link.dataset.contact||'quote'));
   });
