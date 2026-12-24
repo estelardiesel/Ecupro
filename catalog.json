@@ -15,8 +15,8 @@
       "featured": true,
       "tag": "LEITURA E GRAVAÇÃO DE ECU",
       "version": "1.5",
-      "package": "101 cargas",
-      "description": "Software para leitura e gravação de unidades de controle eletrônico. Consulte a solução para o seu fluxo de trabalho automotivo e confirme as cargas e a interface necessárias antes de adquirir.",
+      "package": "101 cargas pré-ativadas",
+      "description": "PCMFLASH 1.5 com as 101 cargas pré-ativadas para leitura e gravação de ECUs. Uma solução para profissionais de eletrônica automotiva, com destaque para aplicações de linha pesada e interfaces Scanmatik compatíveis.",
       "capabilities": [
         {
           "icon": "read",
@@ -30,12 +30,12 @@
         },
         {
           "icon": "modules",
-          "title": "Pacote com 101 cargas",
-          "description": "Oferta de 101 cargas. Confirme a composição do pacote, os módulos aplicáveis e as condições de licenciamento na cotação."
+          "title": "101 cargas já liberadas",
+          "description": "Pacote completo com 101 cargas pré-ativadas. Confirme os módulos aplicáveis à sua ECU e as condições comerciais na cotação."
         }
       ],
-      "compatibility": "O suporte depende do veículo, unidade eletrônica, módulo, protocolo e interface. A lista exata das cargas deve ser confirmada com a equipe comercial.",
-      "requirements": "Confirme sistema operacional, interface de comunicação, ativação e demais requisitos antes da compra.",
+      "compatibility": "Compatível com interfaces Scanmatik, de acordo com o módulo, a ECU, o protocolo e o modelo do adaptador. Confirme a aplicação específica antes de operar.",
+      "requirements": "As 101 cargas já estão pré-ativadas no pacote oferecido. Confirme os requisitos de instalação, interface, cabos e condições de licenciamento na cotação.",
       "images": [],
       "videos": [],
       "faq": [
@@ -45,7 +45,11 @@
         },
         {
           "question": "O que está incluído nas 101 cargas?",
-          "answer": "A oferta prevê 101 cargas. Solicite a relação das cargas incluídas e confirme quais se aplicam ao seu trabalho."
+          "answer": "O PCMFLASH 1.5 oferecido inclui 101 cargas pré-ativadas. Consulte a relação de módulos e a compatibilidade com sua ECU."
+        },
+        {
+          "question": "Funciona com Scanmatik?",
+          "answer": "Sim, com interfaces Scanmatik compatíveis. O modelo do adaptador e os protocolos necessários variam por ECU e módulo. Confirme a configuração para sua aplicação."
         },
         {
           "question": "Como funciona a licença e a ativação?",
@@ -63,8 +67,8 @@
       "translations": {
         "en": {
           "tag": "ECU READING AND WRITING",
-          "package": "101 modules",
-          "description": "Software for reading and writing electronic control units. Explore the solution for your automotive workflow and confirm the required modules and interface before purchasing.",
+          "package": "101 pre-activated modules",
+          "description": "PCMFLASH 1.5 with all 101 modules pre-activated for reading and writing ECUs. A solution for automotive electronics professionals, highlighting heavy-duty applications and compatible Scanmatik interfaces.",
           "capabilities": [
             {
               "icon": "read",
@@ -78,12 +82,12 @@
             },
             {
               "icon": "modules",
-              "title": "101-module package",
-              "description": "Offer of 101 modules. Confirm package contents, applicable modules and licensing terms when requesting a quote."
+              "title": "All 101 modules activated",
+              "description": "Complete package with 101 pre-activated modules. Confirm the modules applicable to your ECU and commercial terms in the quote."
             }
           ],
-          "compatibility": "Support depends on the vehicle, electronic unit, module, protocol and interface. Confirm the exact list of modules with our sales team.",
-          "requirements": "Confirm the operating system, communication interface, activation and any other requirements before purchasing.",
+          "compatibility": "Compatible with Scanmatik interfaces depending on the module, ECU, protocol and adapter model. Confirm the specific application before operation.",
+          "requirements": "All 101 modules are pre-activated in the offered package. Confirm installation, interface, cables and licensing requirements when requesting a quote.",
           "faq": [
             {
               "question": "Does PCMFLASH work with my ECU?",
@@ -91,7 +95,11 @@
             },
             {
               "question": "What is included in the 101-module package?",
-              "answer": "The offer includes 101 modules. Request the list of included modules and confirm which ones apply to your work."
+              "answer": "The offered PCMFLASH 1.5 includes 101 pre-activated modules. Request the module list and confirm compatibility with your ECU."
+            },
+            {
+              "question": "Does it work with Scanmatik?",
+              "answer": "Yes, with compatible Scanmatik interfaces. The adapter model and required protocols vary by ECU and module. Confirm the configuration for your application."
             },
             {
               "question": "How do licensing and activation work?",
@@ -105,9 +113,67 @@
               "question": "How can I purchase?",
               "answer": "Request a quote via WhatsApp. Our team will confirm configuration, availability and commercial terms. There is no checkout or payment on this website."
             }
+          ],
+          "packageNote": "All 101 modules activated",
+          "interface": "Scanmatik",
+          "interfaceNote": "Check adapter and protocol",
+          "heroInterface": "Scanmatik compatibility depends on the module and interface.",
+          "heavyDutyTitle": "Heavy-duty ECU highlights",
+          "heavyDutyIntro": "Reading modules for truck and diesel engine ECU families, among the 101 activated modules.",
+          "heavyDutyNote": "Available operations depend on the ECU variant and protocol. Check the control unit identifier and interface before purchasing.",
+          "heavyDutyModules": [
+            {
+              "number": "41",
+              "family": "Scania EMS S6",
+              "detail": "Reading supported Scania EMS/EDC S6 units."
+            },
+            {
+              "number": "44",
+              "family": "Scania EMS S7 / S8",
+              "detail": "Reading the EMS S7/S8 and EMD1 families in compatible applications."
+            },
+            {
+              "number": "77",
+              "family": "Bosch EDC7",
+              "detail": "Reading the Bosch EDC7 family, depending on the supported variant."
+            },
+            {
+              "number": "99",
+              "family": "Volvo / Renault TRW",
+              "detail": "Reading TRW EMS 2.3 and EMS 2.4 ECUs in Volvo and Renault trucks."
+            }
           ]
         }
-      }
+      },
+      "packageNote": "Todas as cargas liberadas",
+      "interface": "Scanmatik",
+      "interfaceNote": "Modelo e protocolo sob consulta",
+      "heroInterface": "Compatibilidade com Scanmatik, conforme o módulo e a interface.",
+      "heavyDutyTitle": "Linha pesada em destaque",
+      "heavyDutyIntro": "Módulos de leitura para famílias de ECUs de caminhões e motores diesel, entre as 101 cargas liberadas.",
+      "heavyDutyNote": "As operações disponíveis dependem da variante da ECU e do protocolo. Verifique o código da unidade e a interface antes de adquirir.",
+      "heavyDutyModules": [
+        {
+          "number": "41",
+          "family": "Scania EMS S6",
+          "detail": "Leitura de unidades Scania EMS/EDC S6 compatíveis."
+        },
+        {
+          "number": "44",
+          "family": "Scania EMS S7 / S8",
+          "detail": "Leitura da família EMS S7/S8 e EMD1 em aplicações compatíveis."
+        },
+        {
+          "number": "77",
+          "family": "Bosch EDC7",
+          "detail": "Leitura da família Bosch EDC7, conforme a variante suportada."
+        },
+        {
+          "number": "99",
+          "family": "Volvo / Renault TRW",
+          "detail": "Leitura de ECUs TRW EMS 2.3 e EMS 2.4 em caminhões Volvo e Renault."
+        }
+      ]
     }
   ]
 }
