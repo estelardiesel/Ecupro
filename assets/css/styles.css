@@ -79,3 +79,31 @@
 .module-detail-merged{padding:0!important;margin:0 0 9px;font-size:.85rem!important}
 .module-entry-content [hidden]{display:none!important}
 @media(max-width:700px){.module-directory .module-entry>summary{padding:11px 9px;gap:7px;min-height:57px}.module-entry-toggle{font-size:.7rem;gap:4px}.module-entry-content{padding:10px}.directory-grid .module-example{font-size:.8rem}.module-entry>summary .directory-number{padding:5px 6px}}
+
+/* ECUPRO holiday campaign — static, restrained gold accents; no motion or overlays. */
+.year-end-offer{position:relative;max-width:535px;margin:21px 0 0;padding:16px 18px;border:1px solid #806d3e;border-radius:14px;background:radial-gradient(ellipse at 95% 0,#5548304d,transparent 65%),linear-gradient(130deg,#19291d,#18241b);box-shadow:0 8px 25px #07100b38}
+.offer-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.offer-label{display:inline-flex;align-items:center;gap:7px;color:#f5dfa0;font-size:.74rem;font-weight:850;letter-spacing:.075em;line-height:1.4}
+.offer-label svg{width:18px;height:18px;flex:none;color:#f3d991}
+.offer-saving{font-size:.76rem;font-weight:750;color:#e8d3a0;padding:4px 8px;background:#483c264d;border:1px solid #756038;border-radius:6px;white-space:nowrap}
+.offer-prices{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 17px;margin:7px 0 4px}
+.old-price{font-size:.92rem;color:#b2beb6;white-space:nowrap}
+.old-price del{text-decoration-thickness:1.5px}
+.new-price{color:var(--bright);white-space:nowrap;display:inline-flex;gap:6px;align-items:baseline;line-height:1.1}
+.new-price small{font-size:.84rem;font-weight:750;color:#c9ff6a}
+.new-price strong{font-size:clamp(30px,4vw,39px);letter-spacing:-.05em;font-variant-numeric:tabular-nums;font-weight:900;color:var(--bright)}
+.offer-installments{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:.85rem;color:#e9eee7}
+.offer-installments svg{width:18px;height:18px;color:#dfcb91;flex:none}
+.offer-installments small{color:var(--muted);font-size:.72rem}
+.year-end-offer+.hero-actions{margin-top:21px}
+.seasonal-decor{position:absolute;inset:0;pointer-events:none;z-index:0;color:#f0d895}
+.seasonal-decor>span{position:absolute;display:block}
+.snow-a{top:8%;left:8%;width:25px;opacity:.52;transform:rotate(12deg)}
+.snow-b{top:13%;right:9%;width:34px;opacity:.38;transform:rotate(-17deg)}
+.snow-c{bottom:29%;left:12%;width:19px;opacity:.37}
+.seasonal-decor svg{width:100%;height:auto}
+.festive-light{width:4px;height:4px;border-radius:50%;background:#f7de90;box-shadow:0 0 9px #f9df80;opacity:.7}
+.light-a{top:19%;left:21%}.light-b{top:9%;right:24%}.light-c{bottom:34%;right:10%}
+.mobile-offer-price{color:var(--bright);font-size:.81rem}
+@media(max-width:700px){.year-end-offer{margin-top:17px;padding:13px 14px}.offer-top{gap:7px}.offer-label{font-size:.69rem}.offer-saving{font-size:.7rem}.offer-prices{gap:4px 13px;margin:8px 0}.new-price strong{font-size:34px}.offer-installments{font-size:.81rem}.year-end-offer+.hero-actions{margin-top:17px}.snow-a{width:19px}.snow-b{width:25px}.snow-c{width:14px}}
+@media(max-width:365px){.offer-saving{font-size:.65rem;padding:3px 5px}.offer-label{font-size:.65rem;letter-spacing:.035em}.new-price strong{font-size:30px}}

@@ -393,6 +393,15 @@ window.ECUPRO_CONFIG = {
         "dongle": "Sem dongle USB",
         "time": "Em até 1 hora",
         "description": "Ativação do pacote ECUPRO sem necessidade de chave USB (dongle)."
+      },
+      "promotion": {
+        "enabled": true,
+        "season": "year-end",
+        "christmas": true,
+        "currency": "BRL",
+        "regularPrice": 2399,
+        "salePrice": 1299,
+        "maxInstallments": 10
       }
     }
   ]
