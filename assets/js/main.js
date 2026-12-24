@@ -29,8 +29,8 @@
   const sourceMap = {instagram:'Instagram',ig:'Instagram',tiktok:'TikTok',tt:'TikTok',facebook:'Facebook',fb:'Facebook',meta:'Meta'};
   const source = sourceMap[String(utm.utm_source||'').toLowerCase()] || (utm.utm_source?t('Outra campanha','Other campaign'):t('Site ECUPRO','ECUPRO website'));
   const terms = {
-    quote: t('Gostaria de solicitar uma cotação','I would like a quote'),
-    compatibility: t('Gostaria de solicitar uma cotação','I would like a quote'),
+    quote: t('Gostaria de saber mais','I would like to know more'),
+    compatibility: t('Gostaria de saber mais','I would like to know more'),
     demo: t('Gostaria de solicitar uma demonstração','I would like to request a demonstration'),
     specialist: t('Gostaria de falar com um especialista','I would like to speak to a specialist')
   };
@@ -38,10 +38,38 @@
     const product = products.find(p=>p.slug===link.dataset.product) || current;
     const purpose=terms[link.dataset.contact]||terms.quote;
     const moduleNumber = /^\d{1,3}$/.test(link.dataset.module||'') ? link.dataset.module : '';
-    const message = [t('Olá, equipe ECUPRO! ','Hello ECUPRO team! ')+purpose+t(' do ',' for ')+product.name+'.',moduleNumber?t('Módulo: ','Module: ')+moduleNumber:'',t('Origem: ','Source: ')+source,utm.utm_campaign?t('Campanha: ','Campaign: ')+utm.utm_campaign:''].filter(Boolean).join('\n');
+    const message = [t('Olá, equipe ECUPRO! ','Hello ECUPRO team! ')+purpose+(link.dataset.contact==='quote'||link.dataset.contact==='compatibility'?t(' sobre o ',' about '):t(' do ',' for '))+product.name+'.',moduleNumber?t('Módulo: ','Module: ')+moduleNumber:'',t('Origem: ','Source: ')+source,utm.utm_campaign?t('Campanha: ','Campaign: ')+utm.utm_campaign:''].filter(Boolean).join('\n');
     link.href='https://wa.me/'+site.whatsapp+'?text='+encodeURIComponent(message);
     link.addEventListener('click',()=>conversion(product,link.dataset.contact||'quote'));
   });
+  // All rows render in HTML; JS only adds search and opens the directory from its CTA.
+  const directory=document.getElementById('module-directory-list');
+  if(directory){
+    const search=directory.querySelector('[data-module-search]');
+    const input=document.getElementById('module-filter');
+    const counter=document.getElementById('module-results');
+    const empty=directory.querySelector('.module-empty');
+    const rows=Array.from(directory.querySelectorAll('[data-module-row]'));
+    const normalize=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+    function filterModules(){
+      const q=normalize(input.value), tokens=q.split(/\s+/).filter(Boolean);
+      let visible=0;
+      for(const row of rows){
+        const n=Number(row.dataset.moduleNumber), hay=normalize(row.textContent+' '+(row.dataset.moduleKeywords||''));
+        const match=!q||(/^\d+$/.test(q)?Number(q)===n:tokens.every(part=>hay.includes(part)));
+        row.hidden=!match;if(match)visible++;
+      }
+      counter.textContent=visible+' '+t(visible===1?'entrada':'entradas',visible===1?'entry':'entries');
+      empty.hidden=visible!==0;
+    }
+    search.hidden=false;
+    input.addEventListener('input',filterModules);
+    directory.querySelector('[data-clear-modules]').addEventListener('click',()=>{input.value='';filterModules();input.focus();});
+    document.querySelectorAll('[data-open-modules]').forEach(a=>a.addEventListener('click',()=>{directory.open=true;}));
+    const openDirectory=()=>{if(location.hash==='#cargas'||location.hash==='#module-directory-list')directory.open=true;};
+    window.addEventListener('hashchange',openDirectory);
+    openDirectory();filterModules();
+  }
   const validMeta=/^\d{5,25}$/.test(site.metaPixelId||'');
   const validTikTok=/^[A-Z0-9]{5,40}$/i.test(site.tiktokPixelId||'');
   let consent=storage('localStorage','ecupro_measurement') || 'unset', started=false;
