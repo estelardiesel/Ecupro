@@ -30,7 +30,7 @@
   const source = sourceMap[String(utm.utm_source||'').toLowerCase()] || (utm.utm_source?t('Outra campanha','Other campaign'):t('Site ECUPRO','ECUPRO website'));
   const terms = {
     quote: t('Gostaria de solicitar uma cotação','I would like a quote'),
-    compatibility: t('Gostaria de confirmar a compatibilidade','I would like to confirm compatibility'),
+    compatibility: t('Gostaria de solicitar uma cotação','I would like a quote'),
     demo: t('Gostaria de solicitar uma demonstração','I would like to request a demonstration'),
     specialist: t('Gostaria de falar com um especialista','I would like to speak to a specialist')
   };

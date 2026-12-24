@@ -16,44 +16,44 @@ window.ECUPRO_CONFIG = {
       "tag": "LEITURA E GRAVAÇÃO DE ECU",
       "version": "1.5",
       "package": "101 cargas pré-ativadas",
-      "description": "PCMFLASH 1.5 com as 101 cargas pré-ativadas para leitura e gravação de ECUs. Uma solução para profissionais de eletrônica automotiva, com destaque para aplicações de linha pesada e interfaces Scanmatik compatíveis.",
+      "description": "PCMFLASH 1.5 com as 101 cargas pré-ativadas para leitura e gravação de ECUs. Ampla cobertura de linha pesada, veículos comerciais e automóveis, com suporte a Scanmatik 2 PRO e Scanmatik 3.",
       "capabilities": [
         {
           "icon": "read",
           "title": "Leitura de arquivos",
-          "description": "Consulte as possibilidades de leitura da memória da ECU de acordo com o módulo e o protocolo compatível."
+          "description": "Leitura de arquivos e memórias das ECUs atendidas pelas 101 cargas ativadas."
         },
         {
           "icon": "write",
           "title": "Gravação de arquivos",
-          "description": "Avalie a gravação de arquivos em unidades compatíveis, com a interface e os requisitos corretos."
+          "description": "Gravação de arquivos nas ECUs listadas, conforme as operações de cada carga."
         },
         {
           "icon": "modules",
           "title": "101 cargas já liberadas",
-          "description": "Pacote completo com 101 cargas pré-ativadas. Confirme os módulos aplicáveis à sua ECU e as condições comerciais na cotação."
+          "description": "Pacote completo com 101 cargas pré-ativadas, prontas para utilização."
         }
       ],
-      "compatibility": "Compatível com interfaces Scanmatik, de acordo com o módulo, a ECU, o protocolo e o modelo do adaptador. Confirme a aplicação específica antes de operar.",
-      "requirements": "As 101 cargas já estão pré-ativadas no pacote oferecido. Confirme os requisitos de instalação, interface, cabos e condições de licenciamento na cotação.",
+      "compatibility": "Compatível com Scanmatik 2 PRO e Scanmatik 3 e com as ECUs listadas nos 101 módulos ativados.",
+      "requirements": "As 101 cargas já estão pré-ativadas no pacote oferecido. Solicite as informações de instalação e licenciamento pelo WhatsApp.",
       "images": [],
       "videos": [],
       "faq": [
         {
-          "question": "O PCMFLASH funciona com a minha ECU?",
-          "answer": "Depende da unidade eletrônica e da interface utilizada. Informe o veículo, ano, modelo da ECU e sua necessidade para confirmar a compatibilidade."
+          "question": "Quais ECUs o PCMFLASH atende?",
+          "answer": "O PCMFLASH 1.5 atende às famílias de ECUs listadas nos 101 módulos pré-ativados, abrangendo linha pesada, veículos comerciais e automóveis."
         },
         {
           "question": "O que está incluído nas 101 cargas?",
-          "answer": "O PCMFLASH 1.5 oferecido inclui 101 cargas pré-ativadas. Consulte a relação de módulos e a compatibilidade com sua ECU."
+          "answer": "O pacote inclui as 101 cargas pré-ativadas, com todas as cargas liberadas."
         },
         {
           "question": "Funciona com Scanmatik?",
-          "answer": "Sim, com interfaces Scanmatik compatíveis. O modelo do adaptador e os protocolos necessários variam por ECU e módulo. Confirme a configuração para sua aplicação."
+          "answer": "Sim. PCMFLASH 1.5 é compatível com Scanmatik 2 PRO e Scanmatik 3."
         },
         {
           "question": "Quais ECUs de caminhões o módulo 92 cobre?",
-          "answer": "O fabricante lista modelos como MD1CC878, MD1CE100, MD1CE101, MD1CE108, MD1CE100C, MD1CS069 e VD1CC001. A cobertura efetiva e as operações variam conforme o hardware e o software de cada ECU. Envie o código da unidade para consultar."
+          "answer": "A carga 92 inclui as famílias MD1CC878, MD1CE100, MD1CE101, MD1CE108, MD1CE100C, MD1CS069 e VD1CC001."
         },
         {
           "question": "Como funciona a licença e a ativação?",
@@ -65,49 +65,49 @@ window.ECUPRO_CONFIG = {
         },
         {
           "question": "Como posso comprar?",
-          "answer": "Solicite uma cotação pelo WhatsApp. A equipe confirmará a configuração, a disponibilidade e as condições comerciais. Não há checkout ou pagamento neste site."
+          "answer": "Solicite uma cotação pelo WhatsApp. Nossa equipe informa as condições comerciais e de aquisição. Não há checkout ou pagamento neste site."
         }
       ],
       "translations": {
         "en": {
           "tag": "ECU READING AND WRITING",
           "package": "101 pre-activated modules",
-          "description": "PCMFLASH 1.5 with all 101 modules pre-activated for reading and writing ECUs. A solution for automotive electronics professionals, highlighting heavy-duty applications and compatible Scanmatik interfaces.",
+          "description": "PCMFLASH 1.5 with all 101 modules pre-activated for ECU reading and writing. Extensive coverage of trucks, commercial vehicles and passenger cars, with Scanmatik 2 PRO and Scanmatik 3 support.",
           "capabilities": [
             {
               "icon": "read",
               "title": "File reading",
-              "description": "Ask about ECU memory reading options for the compatible module and protocol."
+              "description": "Read files and memory from ECUs covered by the 101 activated modules."
             },
             {
               "icon": "write",
               "title": "File writing",
-              "description": "Evaluate file writing on compatible units, with the correct interface and requirements."
+              "description": "Write files to the listed ECUs using the operations provided by each module."
             },
             {
               "icon": "modules",
               "title": "All 101 modules activated",
-              "description": "Complete package with 101 pre-activated modules. Confirm the modules applicable to your ECU and commercial terms in the quote."
+              "description": "Complete package with all 101 modules pre-activated and ready to use."
             }
           ],
-          "compatibility": "Compatible with Scanmatik interfaces depending on the module, ECU, protocol and adapter model. Confirm the specific application before operation.",
-          "requirements": "All 101 modules are pre-activated in the offered package. Confirm installation, interface, cables and licensing requirements when requesting a quote.",
+          "compatibility": "Supports Scanmatik 2 PRO and Scanmatik 3, as well as the ECUs listed in the 101 activated modules.",
+          "requirements": "All 101 modules are pre-activated in the offered package. Request installation and licensing information via WhatsApp.",
           "faq": [
             {
-              "question": "Does PCMFLASH work with my ECU?",
-              "answer": "It depends on the electronic unit and the interface used. Tell us your vehicle, year, ECU model and what you need to do so we can confirm compatibility."
+              "question": "Which ECUs does PCMFLASH support?",
+              "answer": "PCMFLASH 1.5 supports the ECU families listed in all 101 pre-activated modules, covering heavy-duty, commercial and passenger vehicles."
             },
             {
               "question": "What is included in the 101-module package?",
-              "answer": "The offered PCMFLASH 1.5 includes 101 pre-activated modules. Request the module list and confirm compatibility with your ECU."
+              "answer": "The package includes all 101 pre-activated modules, with every module unlocked."
             },
             {
               "question": "Does it work with Scanmatik?",
-              "answer": "Yes, with compatible Scanmatik interfaces. The adapter model and required protocols vary by ECU and module. Confirm the configuration for your application."
+              "answer": "Yes. PCMFLASH 1.5 is compatible with Scanmatik 2 PRO and Scanmatik 3."
             },
             {
               "question": "Which truck ECUs does module 92 cover?",
-              "answer": "The manufacturer lists models such as MD1CC878, MD1CE100, MD1CE101, MD1CE108, MD1CE100C, MD1CS069 and VD1CC001. Actual coverage and available operations depend on each ECU’s hardware and software. Send the unit identifier to check compatibility."
+              "answer": "Module 92 includes MD1CC878, MD1CE100, MD1CE101, MD1CE108, MD1CE100C, MD1CS069 and VD1CC001 families."
             },
             {
               "question": "How do licensing and activation work?",
@@ -119,31 +119,31 @@ window.ECUPRO_CONFIG = {
             },
             {
               "question": "How can I purchase?",
-              "answer": "Request a quote via WhatsApp. Our team will confirm configuration, availability and commercial terms. There is no checkout or payment on this website."
+              "answer": "Request a quote via WhatsApp. Our team will provide the sales and purchase terms. There is no checkout or payment on this website."
             }
           ],
           "packageNote": "All 101 modules activated",
-          "interface": "Scanmatik",
-          "interfaceNote": "Check adapter and protocol",
-          "heroInterface": "Scanmatik compatibility depends on the module and interface.",
+          "interface": "Scanmatik 2 PRO & 3",
+          "interfaceNote": "Both interfaces supported",
+          "heroInterface": "Compatible with Scanmatik 2 PRO and Scanmatik 3.",
           "heavyDutyTitle": "Heavy-duty ECU highlights",
           "heavyDutyIntro": "Reading modules for truck and diesel engine ECU families, among the 101 activated modules.",
-          "heavyDutyNote": "Available operations depend on the ECU variant and protocol. Check the control unit identifier and interface before purchasing.",
+          "heavyDutyNote": "All 101 modules are activated in the PCMFLASH 1.5 package, including the ECU families listed above.",
           "heavyDutyModules": [
             {
               "number": "41",
               "family": "Scania EMS S6",
-              "detail": "Reading supported Scania EMS/EDC S6 units."
+              "detail": "Reading Scania EMS/EDC S6 units."
             },
             {
               "number": "44",
               "family": "Scania EMS S7 / S8",
-              "detail": "Reading the EMS S7/S8 and EMD1 families in compatible applications."
+              "detail": "Reading the EMS S7/S8 and EMD1 families."
             },
             {
               "number": "77",
               "family": "Bosch EDC7",
-              "detail": "Reading the Bosch EDC7 family, depending on the supported variant."
+              "detail": "Reading the Bosch EDC7 family."
             },
             {
               "number": "99",
@@ -156,7 +156,7 @@ window.ECUPRO_CONFIG = {
             "family": "Bosch MD1 / MG1",
             "badge": "FEATURED · MODULE 92",
             "heading": "Modern Bosch ECUs, including heavy-duty applications",
-            "detail": "Module 92 supports FLASH and EEPROM reading and writing on compatible MD1/MG1 units in service mode. Version 1.5.0 expands support for selected BMW ECUs produced after mid-2020. Available operations and support for protected versions vary by unit.",
+            "detail": "Module 92 provides FLASH and EEPROM reading and writing for Bosch MD1/MG1 ECUs listed in the module, in service mode. Version 1.5.0 expands coverage for selected BMW ECUs produced after mid-2020.",
             "codesTitle": "Truck ECU families listed in the documentation",
             "codes": [
               "MD1CC878",
@@ -167,10 +167,10 @@ window.ECUPRO_CONFIG = {
               "MD1CS069",
               "VD1CC001"
             ],
-            "note": "The list includes truck units; confirm the exact model, hardware, software, protocol and Scanmatik interface before purchasing.",
-            "cta": "Ask about module 92",
-            "applicationTitle": "Truck models to check",
-            "applications": "MAN TGX/TGS/TGM/TGL, Ford Cargo/F-MAX and Volkswagen Constellation/Meteor appear in technical application lists for Bosch MD1CE100/101. Iveco/FPT engines also have MD1CE101 applications. These are candidates, not individually confirmed PCMFLASH support: check the ECU and version."
+            "note": "Module 92 is activated in the 101-module package.",
+            "cta": "Request a quote · module 92",
+            "applicationTitle": "Bosch MD1 truck applications",
+            "applications": "Vehicle applications of Bosch MD1CE100/101 ECUs include MAN TGX/TGS/TGM/TGL, Ford Cargo/F-MAX and Volkswagen Constellation/Meteor. Iveco/FPT engines also use the MD1CE101 family."
           },
           "commercialModules": [
             {
@@ -186,7 +186,7 @@ window.ECUPRO_CONFIG = {
             {
               "number": "91",
               "family": "Mercedes-Benz Sprinter / Delphi",
-              "detail": "CRD3 and CRD3P families, including compatible Sprinter W907 applications."
+              "detail": "CRD3 and CRD3P families, including Sprinter W907 applications."
             },
             {
               "number": "55",
@@ -201,34 +201,34 @@ window.ECUPRO_CONFIG = {
             {
               "number": "49",
               "family": "Hino / Toyota Denso",
-              "detail": "Denso Gen 2 76F0196/198/199/219 families; reading on compatible applications."
+              "detail": "Reading Denso Gen 2 76F0196/198/199/219 families."
             },
             {
               "number": "90",
               "family": "Foton / Yuchai / Isuzu",
-              "detail": "DCM7.24 in Foton/Yuchai applications and DCM6.2AP/DCM7.1AP in compatible Isuzu commercial vehicles."
+              "detail": "DCM7.24 in Foton/Yuchai applications and DCM6.2AP/DCM7.1AP in Isuzu commercial vehicles."
             },
             {
               "number": "93",
               "family": "Tata / Ashok Leyland / Eicher",
-              "detail": "Delphi DCM7.24 in Tata trucks; DCM2.5 and DCM7.1AP in compatible vehicles."
+              "detail": "Delphi DCM7.24 in Tata trucks; DCM2.5 and DCM7.1AP."
             }
           ],
           "additionalModules": [
             {
               "number": "71",
               "family": "Bosch MEDC17 / EDC17",
-              "detail": "FLASH and EEPROM in compatible Bosch ME(D)17 and EDC17 ECU variants."
+              "detail": "FLASH and EEPROM in Bosch ME(D)17 and EDC17 ECUs listed in the module."
             },
             {
               "number": "42 / 80",
               "family": "Denso SH705x / SH725xx",
-              "detail": "Memory reading on compatible Denso SH705x and SH725xx/1N83M units."
+              "detail": "Memory reading on Denso SH705x and SH725xx/1N83M units."
             },
             {
               "number": "74",
               "family": "Toyota Hilux / Fortuner / Hiace",
-              "detail": "2.4 and 2.8 GD diesel applications; check the Denso ECU and generation."
+              "detail": "2.4 and 2.8 GD diesel applications with Denso ECUs."
             },
             {
               "number": "7 / 100",
@@ -238,48 +238,48 @@ window.ECUPRO_CONFIG = {
             {
               "number": "57",
               "family": "VAG SIMOS / PCR2.1",
-              "detail": "SIMOS 8–12 and PCR2.1 families in compatible Volkswagen/Audi applications."
+              "detail": "SIMOS 8–12 and PCR2.1 families in Volkswagen/Audi applications."
             },
             {
               "number": "58 / 83",
               "family": "TCUs DSG / VAG / ZF",
-              "detail": "DQ200, DQ250, DQ380, DQ381, DQ500 and ZF 8HP transmission applications, depending on variant."
+              "detail": "DQ200, DQ250, DQ380, DQ381, DQ500 and ZF 8HP transmission applications."
             },
             {
               "number": "87",
               "family": "Delphi DCM6.2 / DCM7.1B",
-              "detail": "Compatible applications from Citroën, Peugeot, Opel and Fiat."
+              "detail": "Applications from Citroën, Peugeot, Opel and Fiat."
             },
             {
               "number": "101",
               "family": "Marelli 11GC / 11GDB",
-              "detail": "Marelli ECUs in Chinese-market vehicles, with FLASH and EEPROM operations on supported units."
+              "detail": "Marelli ECUs in Chinese-market vehicles, with FLASH and EEPROM operations on listed units."
             }
           ]
         }
       },
       "packageNote": "Todas as cargas liberadas",
-      "interface": "Scanmatik",
-      "interfaceNote": "Modelo e protocolo sob consulta",
-      "heroInterface": "Compatibilidade com Scanmatik, conforme o módulo e a interface.",
+      "interface": "Scanmatik 2 PRO e 3",
+      "interfaceNote": "Ambas as interfaces compatíveis",
+      "heroInterface": "Compatível com Scanmatik 2 PRO e Scanmatik 3.",
       "heavyDutyTitle": "Linha pesada em destaque",
       "heavyDutyIntro": "Módulos de leitura para famílias de ECUs de caminhões e motores diesel, entre as 101 cargas liberadas.",
-      "heavyDutyNote": "As operações disponíveis dependem da variante da ECU e do protocolo. Verifique o código da unidade e a interface antes de adquirir.",
+      "heavyDutyNote": "Todas as 101 cargas estão liberadas no pacote PCMFLASH 1.5, incluindo as famílias de ECUs listadas acima.",
       "heavyDutyModules": [
         {
           "number": "41",
           "family": "Scania EMS S6",
-          "detail": "Leitura de unidades Scania EMS/EDC S6 compatíveis."
+          "detail": "Leitura de unidades Scania EMS/EDC S6."
         },
         {
           "number": "44",
           "family": "Scania EMS S7 / S8",
-          "detail": "Leitura da família EMS S7/S8 e EMD1 em aplicações compatíveis."
+          "detail": "Leitura da família EMS S7/S8 e EMD1."
         },
         {
           "number": "77",
           "family": "Bosch EDC7",
-          "detail": "Leitura da família Bosch EDC7, conforme a variante suportada."
+          "detail": "Leitura da família Bosch EDC7."
         },
         {
           "number": "99",
@@ -292,7 +292,7 @@ window.ECUPRO_CONFIG = {
         "family": "Bosch MD1 / MG1",
         "badge": "DESTAQUE · CARGA 92",
         "heading": "ECUs Bosch modernas, inclusive linha pesada",
-        "detail": "O módulo 92 oferece leitura e gravação de FLASH e EEPROM em unidades MD1/MG1 compatíveis, em modo de serviço. A versão 1.5.0 amplia a cobertura de determinadas ECUs BMW produzidas após meados de 2020. As operações e o suporte a versões protegidas variam por unidade.",
+        "detail": "A carga 92 oferece leitura e gravação de FLASH e EEPROM em ECUs Bosch MD1/MG1 listadas no módulo, em modo de serviço. A versão 1.5.0 amplia a cobertura de determinadas ECUs BMW produzidas após meados de 2020.",
         "codesTitle": "Famílias de caminhões listadas na documentação",
         "codes": [
           "MD1CC878",
@@ -303,10 +303,10 @@ window.ECUPRO_CONFIG = {
           "MD1CS069",
           "VD1CC001"
         ],
-        "note": "A lista inclui unidades de caminhões; confirme o modelo exato, hardware, software, protocolo e interface Scanmatik antes da compra.",
-        "cta": "Consultar carga 92",
-        "applicationTitle": "Modelos de caminhões para consulta",
-        "applications": "MAN TGX/TGS/TGM/TGL, Ford Cargo/F-MAX e Volkswagen Constellation/Meteor aparecem em listas técnicas de aplicação Bosch MD1CE100/101. Motores Iveco/FPT também têm aplicações MD1CE101. Isso identifica candidatos, não confirma suporte individual pelo PCMFLASH: consulte a ECU e a versão."
+        "note": "Carga 92 já liberada no pacote de 101 módulos.",
+        "cta": "Solicitar cotação · carga 92",
+        "applicationTitle": "Aplicações Bosch MD1 em caminhões",
+        "applications": "Entre as aplicações veiculares das ECUs Bosch MD1CE100/101 estão MAN TGX/TGS/TGM/TGL, Ford Cargo/F-MAX e Volkswagen Constellation/Meteor. Motores Iveco/FPT também utilizam a família MD1CE101."
       },
       "commercialModules": [
         {
@@ -322,7 +322,7 @@ window.ECUPRO_CONFIG = {
         {
           "number": "91",
           "family": "Mercedes-Benz Sprinter / Delphi",
-          "detail": "Famílias CRD3 e CRD3P, incluindo aplicações Sprinter W907 compatíveis."
+          "detail": "Famílias CRD3 e CRD3P, incluindo aplicações Sprinter W907."
         },
         {
           "number": "55",
@@ -337,34 +337,34 @@ window.ECUPRO_CONFIG = {
         {
           "number": "49",
           "family": "Hino / Toyota Denso",
-          "detail": "Famílias Denso Gen 2 76F0196/198/199/219; leitura em aplicações compatíveis."
+          "detail": "Leitura das famílias Denso Gen 2 76F0196/198/199/219."
         },
         {
           "number": "90",
           "family": "Foton / Yuchai / Isuzu",
-          "detail": "DCM7.24 em aplicações Foton/Yuchai e DCM6.2AP/DCM7.1AP em comerciais Isuzu compatíveis."
+          "detail": "DCM7.24 em aplicações Foton/Yuchai e DCM6.2AP/DCM7.1AP em comerciais Isuzu."
         },
         {
           "number": "93",
           "family": "Tata / Ashok Leyland / Eicher",
-          "detail": "Delphi DCM7.24 em caminhões Tata; DCM2.5 e DCM7.1AP em modelos compatíveis."
+          "detail": "Delphi DCM7.24 em caminhões Tata; DCM2.5 e DCM7.1AP."
         }
       ],
       "additionalModules": [
         {
           "number": "71",
           "family": "Bosch MEDC17 / EDC17",
-          "detail": "FLASH e EEPROM em variantes de ECU Bosch ME(D)17 e EDC17 compatíveis."
+          "detail": "FLASH e EEPROM em ECUs Bosch ME(D)17 e EDC17 listadas na carga."
         },
         {
           "number": "42 / 80",
           "family": "Denso SH705x / SH725xx",
-          "detail": "Leitura de memórias em unidades Denso SH705x e SH725xx/1N83M compatíveis."
+          "detail": "Leitura de memórias em unidades Denso SH705x e SH725xx/1N83M."
         },
         {
           "number": "74",
           "family": "Toyota Hilux / Fortuner / Hiace",
-          "detail": "Aplicações diesel 2.4 e 2.8 GD, consulte a ECU Denso e a geração."
+          "detail": "Aplicações diesel 2.4 e 2.8 GD com ECUs Denso."
         },
         {
           "number": "7 / 100",
@@ -374,22 +374,22 @@ window.ECUPRO_CONFIG = {
         {
           "number": "57",
           "family": "VAG SIMOS / PCR2.1",
-          "detail": "Famílias SIMOS 8–12 e PCR2.1 de aplicações Volkswagen/Audi compatíveis."
+          "detail": "Famílias SIMOS 8–12 e PCR2.1 em aplicações Volkswagen/Audi."
         },
         {
           "number": "58 / 83",
           "family": "TCUs DSG / VAG / ZF",
-          "detail": "Aplicações de transmissão DQ200, DQ250, DQ380, DQ381, DQ500 e ZF 8HP, conforme variante."
+          "detail": "Aplicações de transmissão DQ200, DQ250, DQ380, DQ381, DQ500 e ZF 8HP."
         },
         {
           "number": "87",
           "family": "Delphi DCM6.2 / DCM7.1B",
-          "detail": "Aplicações compatíveis de Citroën, Peugeot, Opel e Fiat."
+          "detail": "Aplicações de Citroën, Peugeot, Opel e Fiat."
         },
         {
           "number": "101",
           "family": "Marelli 11GC / 11GDB",
-          "detail": "ECUs Marelli de veículos do mercado chinês, com operações de FLASH e EEPROM nas unidades suportadas."
+          "detail": "ECUs Marelli de veículos do mercado chinês, com operações de FLASH e EEPROM nas unidades listadas."
         }
       ]
     }
