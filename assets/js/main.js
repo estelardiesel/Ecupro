@@ -15,6 +15,25 @@
     } catch {}
     return null;
   };
+  // Decorative motion follows the user's device preference and can be paused.
+  const snow=document.querySelector('.snowfall');
+  const snowToggle=document.querySelector('[data-snow-toggle]');
+  if(snow&&snowToggle){
+    const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+    let paused=storage('sessionStorage','ecupro_snow_paused')==='yes';
+    const applySnow=()=>{
+      snow.hidden=paused||motion.matches;
+      snowToggle.hidden=motion.matches;
+      snowToggle.setAttribute('aria-pressed',String(paused));
+      snowToggle.textContent=paused?t('Ativar neve','Resume snow'):t('Pausar neve','Pause snow');
+    };
+    snowToggle.addEventListener('click',()=>{
+      paused=!paused;storage('sessionStorage','ecupro_snow_paused',paused?'yes':'no');applySnow();
+    });
+    if(motion.addEventListener)motion.addEventListener('change',applySnow);
+    else if(motion.addListener)motion.addListener(applySnow);
+    applySnow();
+  }
   // Store campaign codes only, never email addresses, phone numbers or free-form user input.
   const clean = value => /^[a-z0-9_-]{1,64}$/i.test(value || '') && !/\d{9,}/.test(value) ? value : '';
   const query = new URLSearchParams(location.search);
