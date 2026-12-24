@@ -10576,5 +10576,13 @@
         "maxInstallments": 10
       }
     }
-  ]
+  ],
+  "exchangeRates": {
+    "USD": {
+      "brlPerUsd": 5.6511,
+      "asOf": "2026-12-23",
+      "source": "https://www.bcb.gov.br/en/financialstability/exchangerates",
+      "label": "BCB PTAX"
+    }
+  }
 }
