@@ -1,6 +1,6 @@
 window.ECUPRO_CONFIG = {
   "site": {
-    "name": "ECUPRO Technologies",
+    "name": "ECUMODEX",
     "origin": "https://ecupro.estelardiesel.workers.dev",
     "whatsapp": "5511911314089",
     "phoneDisplay": "(11) 91131-4089",
@@ -41,7 +41,7 @@ window.ECUPRO_CONFIG = {
       "faq": [
         {
           "question": "É necessário inserir um dongle USB?",
-          "answer": "Não. A ativação do pacote oferecido pela ECUPRO é realizada sem pendrive dongle."
+          "answer": "Não. A ativação do pacote oferecido pela ECUMODEX é realizada sem pendrive dongle."
         },
         {
           "question": "Em quanto tempo o software é ativado?",
@@ -61,7 +61,7 @@ window.ECUPRO_CONFIG = {
         },
         {
           "question": "Como adquirir?",
-          "answer": "Fale diretamente com a ECUPRO pelo WhatsApp para receber as condições comerciais. Não há pagamento ou checkout online neste site."
+          "answer": "Fale diretamente com a ECUMODEX pelo WhatsApp para receber as condições comerciais. Não há pagamento ou checkout online neste site."
         }
       ],
       "translations": {
@@ -91,7 +91,7 @@ window.ECUPRO_CONFIG = {
           "faq": [
             {
               "question": "Do I need a USB dongle?",
-              "answer": "No. The ECUPRO package is activated without a physical USB dongle."
+              "answer": "No. The ECUMODEX package is activated without a physical USB dongle."
             },
             {
               "question": "How long does activation take?",
@@ -111,7 +111,7 @@ window.ECUPRO_CONFIG = {
             },
             {
               "question": "How can I buy it?",
-              "answer": "Contact ECUPRO directly via WhatsApp for purchase terms. There is no checkout or payment on this website."
+              "answer": "Contact ECUMODEX directly via WhatsApp for purchase terms. There is no checkout or payment on this website."
             }
           ],
           "packageNote": "All 101 modules activated",
@@ -251,7 +251,7 @@ window.ECUPRO_CONFIG = {
           "activation": {
             "dongle": "No USB dongle",
             "time": "Within 1 hour",
-            "description": "ECUPRO package activation without a USB hardware key (dongle)."
+            "description": "ECUMODEX package activation without a USB hardware key (dongle)."
           }
         }
       },
@@ -392,7 +392,7 @@ window.ECUPRO_CONFIG = {
       "activation": {
         "dongle": "Sem dongle USB",
         "time": "Em até 1 hora",
-        "description": "Ativação do pacote ECUPRO sem necessidade de chave USB (dongle)."
+        "description": "Ativação do pacote ECUMODEX sem necessidade de chave USB (dongle)."
       },
       "promotion": {
         "enabled": true,

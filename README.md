@@ -1,4 +1,4 @@
-# ECUPRO Technologies
+# ECUMODEX
 Site estático mobile-first para cotação de softwares automotivos. Produção: Cloudflare Workers (estelardiesel/Ecupro, branch main). Sem checkout e sem backend comercial. O WhatsApp abre uma solicitação; não registra uma venda nem envia a mensagem sozinho.
 
 ## Catálogo
@@ -22,3 +22,6 @@ A versão padrão detecta a preferência do navegador e usa inglês para visitan
 - Inglês: /en/ e /en/software/pcmflash-15/
 - Automático: / e /software/pcmflash-15/
 O catálogo mantém as traduções em products[].translations.en. Ao cadastrar um produto, forneça o texto em ambos os idiomas; depois execute node scripts/build.mjs e versione os arquivos gerados. As mensagens de WhatsApp também são localizadas; os parâmetros UTM acompanham a sessão. Não é usada geolocalização por IP.
+
+## Identidade comercial
+A marca visível é ECUMODEX (ECU PROGRAMMING). O repositório, nome do Worker, URL atual e identificadores internos de armazenamento, configuração e evento permanecem inalterados para preservar deploy, preferências dos visitantes e integrações. Após registrar e conectar um domínio próprio, atualize site.origin no catálogo e regenere as páginas.

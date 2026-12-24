@@ -46,7 +46,7 @@
   // Remove arbitrary query data before loading third-party pixels. Keep hash navigation.
   if (location.search) history.replaceState(null,'',location.pathname+location.hash);
   const sourceMap = {instagram:'Instagram',ig:'Instagram',tiktok:'TikTok',tt:'TikTok',facebook:'Facebook',fb:'Facebook',meta:'Meta'};
-  const source = sourceMap[String(utm.utm_source||'').toLowerCase()] || (utm.utm_source?t('Outra campanha','Other campaign'):t('Site ECUPRO','ECUPRO website'));
+  const source = sourceMap[String(utm.utm_source||'').toLowerCase()] || (utm.utm_source?t('Outra campanha','Other campaign'):t('Site ECUMODEX','ECUMODEX website'));
   const terms = {
     quote: t('Gostaria de saber mais','I would like to know more'),
     compatibility: t('Gostaria de saber mais','I would like to know more'),
@@ -57,7 +57,7 @@
     const product = products.find(p=>p.slug===link.dataset.product) || current;
     const purpose=terms[link.dataset.contact]||terms.quote;
     const moduleNumber = /^\d{1,3}$/.test(link.dataset.module||'') ? link.dataset.module : '';
-    const message = [t('Olá, equipe ECUPRO! ','Hello ECUPRO team! ')+purpose+(link.dataset.contact==='quote'||link.dataset.contact==='compatibility'?t(' sobre o ',' about '):t(' do ',' for '))+product.name+'.',moduleNumber?t('Módulo: ','Module: ')+moduleNumber:'',t('Origem: ','Source: ')+source,utm.utm_campaign?t('Campanha: ','Campaign: ')+utm.utm_campaign:''].filter(Boolean).join('\n');
+    const message = [t('Olá, equipe ECUMODEX! ','Hello ECUMODEX team! ')+purpose+(link.dataset.contact==='quote'||link.dataset.contact==='compatibility'?t(' sobre o ',' about '):t(' do ',' for '))+product.name+'.',moduleNumber?t('Módulo: ','Module: ')+moduleNumber:'',t('Origem: ','Source: ')+source,utm.utm_campaign?t('Campanha: ','Campaign: ')+utm.utm_campaign:''].filter(Boolean).join('\n');
     link.href='https://wa.me/'+site.whatsapp+'?text='+encodeURIComponent(message);
     link.addEventListener('click',()=>conversion(product,link.dataset.contact||'quote'));
   });
