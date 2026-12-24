@@ -1,7 +1,7 @@
 window.ECUPRO_CONFIG = {
   "site": {
     "name": "ECUMODEX",
-    "origin": "https://ecupro.estelardiesel.workers.dev",
+    "origin": "https://ecumodex.com",
     "whatsapp": "5511911314089",
     "phoneDisplay": "(11) 91131-4089",
     "metaPixelId": "",
